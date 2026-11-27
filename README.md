@@ -1,7 +1,5 @@
 # Mechanics Pack
 
-[![Mechanics Pack MCP connector](https://glama.ai/mcp/connectors/io.github.Nero-Engine/mechanics-pack/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Nero-Engine/mechanics-pack)
-
 Free tools a UK garage or mobile mechanic's AI assistant uses on the job: MOT due dates, fees, retests and appeals, labour time estimates, parts plus labour quotes with VAT, ULEZ and Clean Air Zone checks by postcode, consumer rights for repairs and mobile jobs, and fault triage from warning lights and symptoms.
 
 **Endpoint:** `https://mechanics-pack.nerolabs.workers.dev/mcp` (MCP, Streamable HTTP)
@@ -21,6 +19,7 @@ Free tools a UK garage or mobile mechanic's AI assistant uses on the job: MOT du
 | `clean_air_zone_check` | ULEZ and Clean Air Zone check. Says whether a car, van or motorcycle likely meets the London ULEZ, English Clean Air Zone and Scottish Low Emission Zone standards (Euro 4 petrol, Euro 6 diesel, Euro 3 motorcycles) from its euro_standard, or its fuel and first registration date, and what ... |
 | `consumer_rights_check` | Consumer rights for repairs and mobile jobs. Explains in plain words what UK consumer law says for a repair problem, what the garage can and cannot do, and what to say to the customer. |
 | `fault_triage` | Fault triage from warning lights and symptoms. Takes warning lights and symptoms in plain words ("red oil light", "grinding when braking", "clunk over bumps", "white smoke", "won't start, just clicks") and returns how urgent each is (stop_now, garage_today, book_soon) and the overall urgency, what to ch... |
+| `waste_carrier_check` | Live check of the Environment Agency waste carrier register. Searches the Environment Agency public register of waste carriers, brokers and dealers (England) live, by registration number (for example CBDU123456) or business name with an optional postcode. |
 | `trade_profile` | Check the garage's business details. Checks the garage or mechanic's own details (Nero Trade Profile v1: trading name, Companies House number, trade body or scheme and number such as IMI or The Motor Ombudsman, postcode, contact, Nero Work services) and returns them cleaned, with a stable `ner... |
 
 Every tool carries a plain title and the read-only, destructive and open-world hints, so your AI app can ask before anything that changes data.
@@ -37,8 +36,6 @@ The server also serves ready playbooks over the MCP Skills extension (`skills/li
 - **Claude (web or desktop):** Settings, Connectors, Add custom connector, paste the endpoint.
 - **ChatGPT:** Settings, Apps and connectors, Advanced settings, switch on Developer mode, then Create, paste the endpoint, No authentication.
 - **Claude Code:** `claude mcp add --transport http mechanics-pack https://mechanics-pack.nerolabs.workers.dev/mcp`
-- **Cline:** add `"mechanics-pack": { "type": "streamableHttp", "url": "https://mechanics-pack.nerolabs.workers.dev/mcp" }` under `mcpServers` in cline_mcp_settings.json (see llms-install.md).
-- **Gemini CLI:** `gemini extensions install https://github.com/Nero-Engine/mechanics-pack-mcp`
 - **Cursor, VS Code, Windsurf and others:**
 
 ```json
