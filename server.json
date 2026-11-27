@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.Nero-Engine/mechanics-pack",
   "title": "Mechanics Pack",
-  "description": "MOT dates, labour times, repair quotes, ULEZ checks and consumer rights for UK mechanics' AI",
-  "version": "1.0.0",
+  "description": "Live Clean Air Zone and waste carrier register checks, plus UK MOT rules, repair quotes and triage",
+  "version": "1.1.1",
   "repository": {
     "url": "https://github.com/Nero-Engine/mechanics-pack-mcp",
     "source": "github"
