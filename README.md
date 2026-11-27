@@ -1,5 +1,7 @@
 # Mechanics Pack
 
+[![Mechanics Pack MCP connector](https://glama.ai/mcp/connectors/io.github.Nero-Engine/mechanics-pack/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Nero-Engine/mechanics-pack)
+
 Free tools a UK garage or mobile mechanic's AI assistant uses on the job: MOT due dates, fees, retests and appeals, labour time estimates, parts plus labour quotes with VAT, ULEZ and Clean Air Zone checks by postcode, consumer rights for repairs and mobile jobs, and fault triage from warning lights and symptoms.
 
 **Endpoint:** `https://mechanics-pack.nerolabs.workers.dev/mcp` (MCP, Streamable HTTP)
