@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.Nero-Engine/mechanics-pack",
+  "title": "Mechanics Pack",
+  "description": "MOT dates, labour times, repair quotes, ULEZ checks and consumer rights for UK mechanics' AI",
+  "version": "1.0.0",
+  "repository": {
+    "url": "https://github.com/Nero-Engine/mechanics-pack-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://mechanics-pack.nerolabs.workers.dev/docs",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mechanics-pack.nerolabs.workers.dev/mcp"
+    }
+  ]
+}
