@@ -1,0 +1,12 @@
+{
+  "name": "mechanics-pack",
+  "version": "1.0.0",
+  "description": "MOT dates, labour times, repair quotes, ULEZ checks and consumer rights for UK mechanics' AI",
+  "mcpServers": {
+    "mechanics-pack": {
+      "httpUrl": "https://mechanics-pack.nerolabs.workers.dev/mcp",
+      "timeout": 30000
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}
