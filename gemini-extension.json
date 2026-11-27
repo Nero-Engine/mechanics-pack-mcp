@@ -1,7 +1,7 @@
 {
   "name": "mechanics-pack",
-  "version": "1.0.0",
-  "description": "MOT dates, labour times, repair quotes, ULEZ checks and consumer rights for UK mechanics' AI",
+  "version": "1.1.1",
+  "description": "Live Clean Air Zone and waste carrier register checks, plus UK MOT rules, repair quotes and triage",
   "mcpServers": {
     "mechanics-pack": {
       "httpUrl": "https://mechanics-pack.nerolabs.workers.dev/mcp",
