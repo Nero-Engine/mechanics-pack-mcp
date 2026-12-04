@@ -1,5 +1,7 @@
 # Mechanics Pack
 
+[![Mechanics Pack MCP connector](https://glama.ai/mcp/connectors/io.github.Nero-Engine/mechanics-pack/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Nero-Engine/mechanics-pack)
+
 Free tools a UK garage or mobile mechanic's AI assistant uses on the job: MOT due dates, fees, retests and appeals, labour time estimates, parts plus labour quotes with VAT, ULEZ and Clean Air Zone checks by postcode, consumer rights for repairs and mobile jobs, and fault triage from warning lights and symptoms.
 
 **Endpoint:** `https://mechanics-pack.nerolabs.workers.dev/mcp` (MCP, Streamable HTTP)
@@ -36,6 +38,8 @@ The server also serves ready playbooks over the MCP Skills extension (`skills/li
 - **Claude (web or desktop):** Settings, Connectors, Add custom connector, paste the endpoint.
 - **ChatGPT:** Settings, Apps and connectors, Advanced settings, switch on Developer mode, then Create, paste the endpoint, No authentication.
 - **Claude Code:** `claude mcp add --transport http mechanics-pack https://mechanics-pack.nerolabs.workers.dev/mcp`
+- **Cline:** add `"mechanics-pack": { "type": "streamableHttp", "url": "https://mechanics-pack.nerolabs.workers.dev/mcp" }` under `mcpServers` in cline_mcp_settings.json (see llms-install.md).
+- **Gemini CLI:** `gemini extensions install https://github.com/Nero-Engine/mechanics-pack-mcp`
 - **Cursor, VS Code, Windsurf and others:**
 
 ```json

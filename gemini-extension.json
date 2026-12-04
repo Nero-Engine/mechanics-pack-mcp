@@ -1,6 +1,6 @@
 {
   "name": "mechanics-pack",
-  "version": "1.1.1",
+  "version": "1.1.2",
   "description": "Live Clean Air Zone and waste carrier register checks, plus UK MOT rules, repair quotes and triage",
   "mcpServers": {
     "mechanics-pack": {
